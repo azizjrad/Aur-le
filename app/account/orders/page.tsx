@@ -39,7 +39,7 @@ export default function AccountOrdersPage() {
 
   return (
     <main className="min-h-screen">
-      <Header onCategoryChange={() => {}} />
+      <Header />
 
       <section className="py-20 px-8">
         <div className="max-w-6xl mx-auto">

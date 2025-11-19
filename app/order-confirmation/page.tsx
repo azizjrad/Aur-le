@@ -23,7 +23,7 @@ export default function OrderConfirmationPage() {
 
   return (
     <main className="min-h-screen">
-      <Header onCategoryChange={() => {}} />
+      <Header />
 
       <section className="py-20 px-8">
         <div className="max-w-2xl mx-auto text-center">

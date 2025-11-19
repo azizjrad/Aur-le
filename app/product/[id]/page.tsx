@@ -47,7 +47,7 @@ export default function ProductPage({ params }: { params: { id: string } }) {
 
   return (
     <main className="min-h-screen">
-      <Header onCategoryChange={() => {}} />
+      <Header />
       <ProductDetail product={product} />
       <Footer />
       <CartSidebar />

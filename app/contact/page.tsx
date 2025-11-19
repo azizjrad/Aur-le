@@ -32,7 +32,7 @@ export default function ContactPage() {
 
   return (
     <main className="min-h-screen">
-      <Header onCategoryChange={() => {}} />
+      <Header />
 
       <section className="py-20 px-8">
         <div className="max-w-4xl mx-auto">

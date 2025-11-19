@@ -14,7 +14,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen">
-      <Header onCategoryChange={setSelectedCategory} />
+      <Header />
       <Hero />
       <ProductGrid
         selectedCategory={selectedCategory}
